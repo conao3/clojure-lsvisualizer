@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="lsvisualizer: A Clojure tool that visualizes Language Server Protocol messages and data" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="lsvisualizer: Planned visualizer for Language Server Protocol messages, with only a stub so far" width="880"></p>
 
-<p align="center"><strong>A Clojure tool that visualizes Language Server Protocol messages and data</strong></p>
+<p align="center"><strong>Planned visualizer for Language Server Protocol messages, with only a stub so far</strong></p>
 
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/clojure-lsvisualizer" alt="License"></a> <a href="https://github.com/conao3/clojure-lsvisualizer/stargazers"><img src="https://img.shields.io/github/stars/conao3/clojure-lsvisualizer?style=flat" alt="GitHub stars"></a></p>
 
